@@ -5,7 +5,7 @@ An AI-powered student analytics platform that identifies students who may be aca
 
 ## 🚀 Live Application
 
-**Try EduPulse AI:** [Open Live Application](PASTE_YOUR_STREAMLIT_LINK_HERE)
+**Try EduPulse AI:** [Open Live Application](https://edupulse-ai-jzeqvg47m2sfga7stdax5u.streamlit.app/)
 
 ## 🛠️ Technologies Used
 - Python
